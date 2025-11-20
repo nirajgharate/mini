@@ -1,0 +1,53 @@
+[
+    {
+        "id": 1,
+        "name": "Story Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 0,
+        "category": "Free",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Motivation Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 20,
+        "category": "Motivation",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },{
+        "id": 3,
+        "name": "Music Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 0,
+        "category": "Free",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },{
+        "id": 4,
+        "name": "Sport Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 10,
+        "category": "Free",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },{
+        "id": 5,
+        "name": "Love Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 50,
+        "category": "Love",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },{
+        "id": 6,
+        "name": "Pirate Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 60,
+        "category": "Sci-fi",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    },{
+        "id": 7,
+        "name": "Cultivation Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit",
+        "price": 0,
+        "category": "Free",
+        "image": "https://i.pinimg.com/736x/f2/30/0e/f2300ea2b862b1be3ffa7c67e98dc5fe.jpg"
+    }
+]
