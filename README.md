@@ -1,0 +1,2 @@
+# mini
+mern project
